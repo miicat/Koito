@@ -1,6 +1,6 @@
 {
   "name": "koito",
-  "version": "v0.4.1",
+  "version": "v0.4.2",
   "private": true,
   "type": "module",
   "scripts": {
