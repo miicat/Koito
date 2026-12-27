@@ -9,7 +9,7 @@ import (
 	"github.com/gabehf/koito/engine"
 )
 
-const defaultVersion = "v0.4.2"
+const defaultVersion = "v0.4.3"
 
 var Version = defaultVersion
 
